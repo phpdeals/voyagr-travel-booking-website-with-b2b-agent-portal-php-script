@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/voyagr-travel-booking-website-with-b2b-agent-portal-php-script/sitemap.xml

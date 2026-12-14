@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>Page not found | Voyagr</title>
+<style>
+:root{--bg:#fff;--soft:#f5f7fb;--ink:#101828;--ink2:#475467;--line:#e4e7ec;--brand:#4f46e5;--on:#fff;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--soft:#161b22;--ink:#f0f3f6;--ink2:#a9b4c0;--line:#2b323b;--brand:#8b93f8;--on:#0d1117}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-wrap:break-word}
+a{color:var(--brand)}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--soft)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px}
+.logo{font-weight:800;font-size:19px;text-decoration:none;color:var(--ink)}.logo span{color:var(--brand)}
+.bar .btn{min-height:40px;padding:0 14px;font-size:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"head shot" "buy shot";grid-template-rows:auto auto;column-gap:34px;align-content:center;padding:36px 0 18px}
+.hh{grid-area:head;align-self:end}.hs{grid-area:shot;align-self:center}.hb{grid-area:buy;align-self:start}
+.kicker{margin:0 0 8px;font-weight:700;font-size:14px;color:var(--brand)}
+h1{font-size:clamp(1.65rem,4vw,2.45rem);line-height:1.18;margin:0 0 14px}
+.lead{font-size:1.1rem;color:var(--ink2);margin:0 0 18px}
+.price{margin:0 0 14px;color:var(--ink2)}.price strong{font-size:1.5rem;color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700;text-decoration:none;text-align:center}
+.btn.main{background:var(--brand);border-color:var(--brand);color:var(--on)}
+.mail{margin:12px 0 0;font-size:14.5px;color:var(--ink2)}
+.trust{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;padding:0;margin:16px 0 0;font-size:14px;color:var(--ink2)}
+.trust li::before{content:"\2713\00a0";color:var(--brand);font-weight:800}
+img{max-width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block;width:100%}
+h2{font-size:clamp(1.35rem,3vw,1.85rem);line-height:1.28;margin:52px 0 16px}
+h3{font-size:1.07rem;line-height:1.4;margin:0 0 8px}
+.prose{max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--soft);min-width:0}
+.card p{margin:0;color:var(--ink2)}.card ul{margin:0;padding-left:20px;color:var(--ink2)}.card li{margin:5px 0}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 4px 52px;margin:0 0 16px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--brand);color:var(--on);display:flex;align-items:center;justify-content:center;font-weight:800}
+.steps p{margin:0;color:var(--ink2)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+figure{margin:0;min-width:0}figcaption{font-size:13.5px;color:var(--ink2);margin-top:6px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}thead th{background:var(--soft)}tbody tr:last-child>*{border-bottom:0}
+.note{color:var(--ink2);font-size:14.5px}
+details{border:1px solid var(--line);border-radius:12px;margin:0 0 10px;padding:0 16px}
+summary{cursor:pointer;padding:13px 0;min-height:48px}summary h3{display:inline;margin:0;font-size:1rem}
+details p{margin:0 0 14px;color:var(--ink2)}
+.band{margin:48px 0 0;padding:28px 22px;border:1px solid var(--line);border-radius:18px;background:var(--soft);text-align:center}
+.band .cta{justify-content:center}.bandh{font-size:1.3rem;font-weight:800;margin:0 0 10px}
+footer{margin-top:44px;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--ink2);font-size:14px}
+.stick{display:none}
+@media (max-width:860px){.hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "shot" "buy";row-gap:18px;padding-top:22px}.hh .lead{margin:0}}
+@media (max-width:560px){
+.cta .btn{width:100%}.bar .btn{display:none}
+.stick{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:5;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
+.stick .btn{flex:1;min-height:46px;padding:0 8px}
+footer{padding-bottom:110px}
+}
+.toc{margin:28px 0 0;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+.toc p{margin:0 0 6px;font-weight:800}.toc ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));column-gap:18px}
+.toc a{display:block;padding:7px 0;font-size:15px}
+.rel{list-style:none;padding:0;margin:0}
+section[id]{scroll-margin-top:16px}</style>
+</head>
+<body>
+<main class="w prose"><h1>Page not found</h1>
+<p>That address is not here. Go to the <a href="https://phpdeals.github.io/voyagr-travel-booking-website-with-b2b-agent-portal-php-script/">Voyagr: a travel booking website with B2B agent portal</a> page, or see <a href="https://phpdeals.com/c/jqkyd26u">Voyagr on PhpDeals</a>.</p>
+</main>
+</body>
+</html>
